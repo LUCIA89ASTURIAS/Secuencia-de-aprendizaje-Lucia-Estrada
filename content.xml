@@ -1,0 +1,932 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260325175120UC3T4A</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202603251751207SV6UE</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>¿ENCAJAS EN ESTE ROMPECABEZAS?</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>SITUACIÓN DE APRENDIZAJE QUE CONSTA DE 2 TAREAS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>LUCÍA ESTRADA VARELA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774453894259</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mn6817i5-r0d0ncew3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817i5-r0d0ncew3</odePageId>
+      <odeBlockId>block-1774436087760-fhcju6dsi</odeBlockId>
+      <blockName>DESCRIPCIÓN DE LA SITUACIÓN DE APRENDIZAJE</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817i5-r0d0ncew3</odePageId>
+          <odeBlockId>block-1774436087760-fhcju6dsi</odeBlockId>
+          <odeIdeviceId>idevice-1774436087737-mrioqwvgw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Etapa educativa y nivel al que se dirige: Educación Primaria. 6º curso.</p>
+<p><br />Áreas, materias y /o módulos implicados: Ciencias Sociales.</p>
+<p><br />Agrupamientos y organización espacial: Grupos heterogéneos, gran grupo o grupo-clase y trabajo individual.</p>
+<p><br />Temporalización: 12 sesiones de 45 minutos.</p>
+<p><br />Describe todos los productos que desarrollará el alumnado mediante la realización de las tareas: </p>
+<p>- Se realizarán fotografías para confeccionar un listado de carencias o necesidades en materia cultural y social que requiere la capital de concejo.</p>
+<p>- Informe con propuestas de mejora.</p>
+<p>- Carta de presentación.</p>
+<p>- Podcast que se difundirá a través de la radio escolar.</p>
+<p>- Investigación utilizando la técnica del aprendizaje cooperativo.</p>
+<p>- Rutina de pensamiento "confronta y verifica".</p>
+<p>- Diseño y planificación de un recorrido por Oviedo.</p>
+<p>- Elaboración de un tríptico.</p>
+<p>- Grabación audiovisual.</p>
+<p><br />Indica las herramientas tecnológicas que utilizarán docentes y alumnado:</p>
+<p>- Correo electrónico.</p>
+<p>- Buscador web.</p>
+<p>- Recursos para grabar audio y video.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774436087737-mrioqwvgw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Etapa educativa y nivel al que se dirige: Educación Primaria. 6º curso.</p>\n<p><br />Áreas, materias y /o módulos implicados: Ciencias Sociales.</p>\n<p><br />Agrupamientos y organización espacial: Grupos heterogéneos, gran grupo o grupo-clase y trabajo individual.</p>\n<p><br />Temporalización: 12 sesiones de 45 minutos.</p>\n<p><br />Describe todos los productos que desarrollará el alumnado mediante la realización de las tareas: </p>\n<p>- Se realizarán fotografías para confeccionar un listado de carencias o necesidades en materia cultural y social que requiere la capital de concejo.</p>\n<p>- Informe con propuestas de mejora.</p>\n<p>- Carta de presentación.</p>\n<p>- Podcast que se difundirá a través de la radio escolar.</p>\n<p>- Investigación utilizando la técnica del aprendizaje cooperativo.</p>\n<p>- Rutina de pensamiento \"confronta y verifica\".</p>\n<p>- Diseño y planificación de un recorrido por Oviedo.</p>\n<p>- Elaboración de un tríptico.</p>\n<p>- Grabación audiovisual.</p>\n<p><br />Indica las herramientas tecnológicas que utilizarán docentes y alumnado:</p>\n<p>- Correo electrónico.</p>\n<p>- Buscador web.</p>\n<p>- Recursos para grabar audio y video.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817ia-76an94vx6</odePageId>
+  <odeParentPageId>page-mn6817i5-r0d0ncew3</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817ia-76an94vx6</odePageId>
+      <odeBlockId>block-1774439673792-azgqwq3dr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817ia-76an94vx6</odePageId>
+          <odeBlockId>block-1774439673792-azgqwq3dr</odeBlockId>
+          <odeIdeviceId>idevice-1774439673767-z6zrcrtuu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La situación de aprendizaje “¿Encajas en este rompecabezas? busca, partiendo de una situación estimulante próxima al alumnado (como podría ser la selección de un tema de forma conjunta tras una contemplación del ambiente) que éste distinga distintos elementos del medio próximo, entre ellos las diferentes instituciones, buscando que el alumnado sea consciente de la relevancia de ser partícipe de en la vida comunitaria del mismo, desde la pluralidad y la tolerancia.</p>
+<p>De esta manera, el alumnado llevará a cabo una investigación de los elementos de su concejo que se puedan perfeccionar, explorará probables respuestas y hará proposiciones que se presentarán en las instituciones municipales.</p>
+<p>Se proponen 2 tareas, en las que el alumnado comprenderá las características más importantes de las instituciones municipales y del Principado de Asturias.</p>
+<p>La situación de aprendizaje se sustenta en actividades que sean significativas y tareas competenciales y productivas y representa una herramienta útil para resolver problemas de manera cooperativa, aumentando la autoestima y el razonamiento del alumnado.</p>
+<p>El trabajo colaborativo, unido de un trabajo individual, permite a nuestros estudiantes enfrentar pensamientos, intercambiar información, variar conceptos previos, proporcionar y aceptar ayuda, desarrollando habilidades sociales, favoreciendo la interacción y la construcción compartida del saber.</p>
+<p>Como punto de partida se utilizarán situaciones significativas para el alumnado, se trabajarán distintos aspectos fundamentalmente competenciales, que aproximarán al alumnado no solo a las competencias propias de las Ciencias Sociales en Primaria, sino también a conocimientos elementales y competencias de otras asignaturas. Algunos ejemplos son:</p>
+<p>-          En Lengua, con la primera tarea, que trata sobre la identificación de las diversas lenguas del mundo.</p>
+<p>-          En Valores, con la competencia 2, vinculada con obrar y relacionarse de acuerdo con los valores y normas cívicos.</p>
+<p>-          En Artística, hallamos conexión con la competencia específica2, que se relaciona con indagar sobre manifestaciones artísticas y culturales y sus ambientes.</p>
+<p>Los productos que se obtendrán son 2 tareas:</p>
+<p>-          Tarea 1:</p>
+<p>Salida por el medio y contemplación de demandas.</p>
+<p>Elección colaborativa de aspectos que deben mejorar.</p>
+<p>Correo electrónico a los departamentos municipales</p>
+<p>Podcast.</p>
+<p>-          Tarea 2:</p>
+<p>Infografía de la Junta General del Principado de Asturias.</p>
+<p>Comparación entre el ayuntamiento y la autonomía.</p>
+<p>Croquis de un recorrido por Cangas del Narcea y tríptico.</p>
+<p>Realizar un video de divulgación.</p>
+<p> </p>
+<p>Esta situación de aprendizaje se relaciona con los siguientes Objetivos de Desarrollo Sostenible:</p>
+<p>-           ODS 5: Resolución pacífica de conflictos.</p>
+<p>-           ODS 8: Cooperación y convivencia.</p>
+<p>-           ODS 16: Promover sociedades justas, pacíficas e inclusivas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774439673767-z6zrcrtuu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La situación de aprendizaje “¿Encajas en este rompecabezas? busca, partiendo de una situación estimulante próxima al alumnado (como podría ser la selección de un tema de forma conjunta tras una contemplación del ambiente) que éste distinga distintos elementos del medio próximo, entre ellos las diferentes instituciones, buscando que el alumnado sea consciente de la relevancia de ser partícipe de en la vida comunitaria del mismo, desde la pluralidad y la tolerancia.</p>\n<p>De esta manera, el alumnado llevará a cabo una investigación de los elementos de su concejo que se puedan perfeccionar, explorará probables respuestas y hará proposiciones que se presentarán en las instituciones municipales.</p>\n<p>Se proponen 2 tareas, en las que el alumnado comprenderá las características más importantes de las instituciones municipales y del Principado de Asturias.</p>\n<p>La situación de aprendizaje se sustenta en actividades que sean significativas y tareas competenciales y productivas y representa una herramienta útil para resolver problemas de manera cooperativa, aumentando la autoestima y el razonamiento del alumnado.</p>\n<p>El trabajo colaborativo, unido de un trabajo individual, permite a nuestros estudiantes enfrentar pensamientos, intercambiar información, variar conceptos previos, proporcionar y aceptar ayuda, desarrollando habilidades sociales, favoreciendo la interacción y la construcción compartida del saber.</p>\n<p>Como punto de partida se utilizarán situaciones significativas para el alumnado, se trabajarán distintos aspectos fundamentalmente competenciales, que aproximarán al alumnado no solo a las competencias propias de las Ciencias Sociales en Primaria, sino también a conocimientos elementales y competencias de otras asignaturas. Algunos ejemplos son:</p>\n<p>-          En Lengua, con la primera tarea, que trata sobre la identificación de las diversas lenguas del mundo.</p>\n<p>-          En Valores, con la competencia 2, vinculada con obrar y relacionarse de acuerdo con los valores y normas cívicos.</p>\n<p>-          En Artística, hallamos conexión con la competencia específica2, que se relaciona con indagar sobre manifestaciones artísticas y culturales y sus ambientes.</p>\n<p>Los productos que se obtendrán son 2 tareas:</p>\n<p>-          Tarea 1:</p>\n<p>Salida por el medio y contemplación de demandas.</p>\n<p>Elección colaborativa de aspectos que deben mejorar.</p>\n<p>Correo electrónico a los departamentos municipales</p>\n<p>Podcast.</p>\n<p>-          Tarea 2:</p>\n<p>Infografía de la Junta General del Principado de Asturias.</p>\n<p>Comparación entre el ayuntamiento y la autonomía.</p>\n<p>Croquis de un recorrido por Cangas del Narcea y tríptico.</p>\n<p>Realizar un video de divulgación.</p>\n<p> </p>\n<p>Esta situación de aprendizaje se relaciona con los siguientes Objetivos de Desarrollo Sostenible:</p>\n<p>-           ODS 5: Resolución pacífica de conflictos.</p>\n<p>-           ODS 8: Cooperación y convivencia.</p>\n<p>-           ODS 16: Promover sociedades justas, pacíficas e inclusivas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817ib-q7pyxnvog</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Elemento curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elemento curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elemento curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817ib-q7pyxnvog</odePageId>
+      <odeBlockId>block-1774439922560-q8v6ld1sc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817ib-q7pyxnvog</odePageId>
+          <odeBlockId>block-1774439922560-q8v6ld1sc</odeBlockId>
+          <odeIdeviceId>idevice-1774439922555-umln5xz74</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table style="width: 100%;" border="1">
+<tbody>
+<tr>
+<td colspan="3" style="width: 100%; text-align: center;">Conexión con los elementos curriculares</td>
+</tr>
+<tr>
+<td style="width: 33.3333%;">Competencias específicas</td>
+<td style="width: 33.3333%;">Criterios de evaluación</td>
+<td style="width: 33.3333%;">Descriptores del perfil de salida</td>
+</tr>
+<tr>
+<td style="width: 33.3333%;">2. Identificar las causas y consecuencias de la intervención humana en el entorno, desde los puntos de vista social, económico, cultural, tecnológico y ambiental, para mejorar la capacidad de afrontar problemas, buscar soluciones y actuar de manera individual y cooperativa en su resolución, y para poner en práctica hábitos de vida sostenibles y consecuentes con el respeto, el cuidado y la protección de las personas y del planeta.</td>
+<td style="width: 33.3333%;">2.2. Participar con actitud emprendedora en la búsqueda, contraste y evaluación de propuestas para afrontar problemas ecosociales, buscar soluciones y actuar para su resolución, a partir del análisis de las causas y consecuencias de la intervención humana en el entorno.</td>
+<td style="width: 33.3333%;">
+<p>STEM5</p>
+<p>CPSAA4</p>
+<p>CC3</p>
+<p>CE1</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3333%;">5. Participar en el entorno y la vida social de forma eficaz y constructiva desde el respeto a los valores democráticos, los derechos humanos y de la infancia y los principios y valores de la Constitución española y la Unión Europea, valorando la función del Estado y sus instituciones en el mantenimiento de la paz y la seguridad integral ciudadana, para generar interacciones respetuosas y equitativas y promover la resolución pacífica y dialogada de los conflictos.</td>
+<td style="width: 33.3333%;">
+<p>5.1. Resolver de forma pacífica y dialogada los conflictos, promoviendo una interacción respetuosa, equitativa e igualitaria, a partir del lenguaje inclusivo y no violento, explicando y ejercitando las principales normas, derechos, deberes y libertades que forman parte de la Constitución española, y de la Unión Europea, y conociendo la función que el Estado y sus instituciones desempeñan en el mantenimiento de la paz, la seguridad integral ciudadana y el reconocimiento de las víctimas de violencia inclusive la de género</p>
+<p>5.2. Explicar el funcionamiento general de los órganos de gobierno del municipio, de las Comunidades Autónomas, del Estado español y de la Unión Europea, valorando sus funciones y la gestión de los servicios públicos para la ciudadanía.</p>
+</td>
+<td style="width: 33.3333%;">
+<p>CCL5</p>
+<p>CC2</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p>CPSAA1</p>
+<p>CC1</p>
+<p>CC3</p>
+<p>CCEC1</p>
+</td>
+</tr>
+<tr>
+<td colspan="3" style="width: 100%; text-align: center;">Saberes Básicos<br /></td>
+</tr>
+<tr>
+<td colspan="3" style="width: 100%;">
+<p>Bloque A. Sociedades y territorios – Retos del mundo actual</p>
+<p>-          Ciudadanía activa. Fundamentos y principios para la organización política y gestión del territorio en España y en el Principado de Asturias. Participación social y ciudadana.</p>
+<p>Bloque A. Sociedades y territorios – Sociedades en el tiempo</p>
+<p>-          El patrimonio natural y cultural como bien y recurso; su uso, cuidado y conservación.</p>
+<p>Bloque A. Sociedades y territorios – Conciencia ecosocial</p>
+<p>-          Responsabilidad ecosocial. Ecodependencia, interdependencia e interrelación entre personas, sociedades y medio natural.</p>
+<p>Agenda Urbana. El desarrollo urbano sostenible. La ciudad como espacio de convivencia.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774439922555-umln5xz74","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table style=\"width: 100%;\" border=\"1\">\n<tbody>\n<tr>\n<td colspan=\"3\" style=\"width: 100%; text-align: center;\">Conexión con los elementos curriculares</td>\n</tr>\n<tr>\n<td style=\"width: 33.3333%;\">Competencias específicas</td>\n<td style=\"width: 33.3333%;\">Criterios de evaluación</td>\n<td style=\"width: 33.3333%;\">Descriptores del perfil de salida</td>\n</tr>\n<tr>\n<td style=\"width: 33.3333%;\">2. Identificar las causas y consecuencias de la intervención humana en el entorno, desde los puntos de vista social, económico, cultural, tecnológico y ambiental, para mejorar la capacidad de afrontar problemas, buscar soluciones y actuar de manera individual y cooperativa en su resolución, y para poner en práctica hábitos de vida sostenibles y consecuentes con el respeto, el cuidado y la protección de las personas y del planeta.</td>\n<td style=\"width: 33.3333%;\">2.2. Participar con actitud emprendedora en la búsqueda, contraste y evaluación de propuestas para afrontar problemas ecosociales, buscar soluciones y actuar para su resolución, a partir del análisis de las causas y consecuencias de la intervención humana en el entorno.</td>\n<td style=\"width: 33.3333%;\">\n<p>STEM5</p>\n<p>CPSAA4</p>\n<p>CC3</p>\n<p>CE1</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 33.3333%;\">5. Participar en el entorno y la vida social de forma eficaz y constructiva desde el respeto a los valores democráticos, los derechos humanos y de la infancia y los principios y valores de la Constitución española y la Unión Europea, valorando la función del Estado y sus instituciones en el mantenimiento de la paz y la seguridad integral ciudadana, para generar interacciones respetuosas y equitativas y promover la resolución pacífica y dialogada de los conflictos.</td>\n<td style=\"width: 33.3333%;\">\n<p>5.1. Resolver de forma pacífica y dialogada los conflictos, promoviendo una interacción respetuosa, equitativa e igualitaria, a partir del lenguaje inclusivo y no violento, explicando y ejercitando las principales normas, derechos, deberes y libertades que forman parte de la Constitución española, y de la Unión Europea, y conociendo la función que el Estado y sus instituciones desempeñan en el mantenimiento de la paz, la seguridad integral ciudadana y el reconocimiento de las víctimas de violencia inclusive la de género</p>\n<p>5.2. Explicar el funcionamiento general de los órganos de gobierno del municipio, de las Comunidades Autónomas, del Estado español y de la Unión Europea, valorando sus funciones y la gestión de los servicios públicos para la ciudadanía.</p>\n</td>\n<td style=\"width: 33.3333%;\">\n<p>CCL5</p>\n<p>CC2</p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p>CPSAA1</p>\n<p>CC1</p>\n<p>CC3</p>\n<p>CCEC1</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"3\" style=\"width: 100%; text-align: center;\">Saberes Básicos<br /></td>\n</tr>\n<tr>\n<td colspan=\"3\" style=\"width: 100%;\">\n<p>Bloque A. Sociedades y territorios – Retos del mundo actual</p>\n<p>-          Ciudadanía activa. Fundamentos y principios para la organización política y gestión del territorio en España y en el Principado de Asturias. Participación social y ciudadana.</p>\n<p>Bloque A. Sociedades y territorios – Sociedades en el tiempo</p>\n<p>-          El patrimonio natural y cultural como bien y recurso; su uso, cuidado y conservación.</p>\n<p>Bloque A. Sociedades y territorios – Conciencia ecosocial</p>\n<p>-          Responsabilidad ecosocial. Ecodependencia, interdependencia e interrelación entre personas, sociedades y medio natural.</p>\n<p>Agenda Urbana. El desarrollo urbano sostenible. La ciudad como espacio de convivencia.</p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817ic-s0uhicxwn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817ic-s0uhicxwn</odePageId>
+      <odeBlockId>block-1774441029443-y1kbxh0st</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817ic-s0uhicxwn</odePageId>
+          <odeBlockId>block-1774441029443-y1kbxh0st</odeBlockId>
+          <odeIdeviceId>idevice-1774441029199-jyr308cyl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>- Aprendizaje basado en el pensamiento.</p>
+<p>- Aprendizaje basado en proyectos.</p>
+<p>- Aprendizaje basado en retos.</p>
+<p>- Aprendizaje servicio.</p>
+<p>- Técnicas y dinámicas de grupo.</p>
+<p>- Talleres.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774441029199-jyr308cyl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>- Aprendizaje basado en el pensamiento.</p>\n<p>- Aprendizaje basado en proyectos.</p>\n<p>- Aprendizaje basado en retos.</p>\n<p>- Aprendizaje servicio.</p>\n<p>- Técnicas y dinámicas de grupo.</p>\n<p>- Talleres.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817id-1nq8b0ysq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817id-1nq8b0ysq</odePageId>
+      <odeBlockId>block-1774441446352-o50qvsbyk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817id-1nq8b0ysq</odePageId>
+          <odeBlockId>block-1774441446352-o50qvsbyk</odeBlockId>
+          <odeIdeviceId>idevice-1774441446340-hyu8o8dm9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Plan de Digitalización, Proyecto Vial, Plan de Atención a la Diversidad y Plan de Lectura.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774441446340-hyu8o8dm9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Plan de Digitalización, Proyecto Vial, Plan de Atención a la Diversidad y Plan de Lectura.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817ie-95g568ehx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817ie-95g568ehx</odePageId>
+      <odeBlockId>block-1774445016129-95y36rebg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817ie-95g568ehx</odePageId>
+          <odeBlockId>block-1774445016129-95y36rebg</odeBlockId>
+          <odeIdeviceId>idevice-1774445016110-2gxxg80u0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>-          Salida al ayuntamiento y a diferentes puntos de la capital del concejo.</p>
+<p>-          Salida a la Junta y a diferentes puntos de interés de Oviedo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774445016110-2gxxg80u0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>-          Salida al ayuntamiento y a diferentes puntos de la capital del concejo.</p>\n<p>-          Salida a la Junta y a diferentes puntos de interés de Oviedo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn6817if-5cev2grxn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn6817if-5cev2grxn</odePageId>
+      <odeBlockId>block-1774453658989-xabujvoxp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817if-5cev2grxn</odePageId>
+          <odeBlockId>block-1774453658989-xabujvoxp</odeBlockId>
+          <odeIdeviceId>idevice-1774453657614-p7kbwsedf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip1.png" /></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774453657614-p7kbwsedf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" /></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mn6817if-5cev2grxn</odePageId>
+      <odeBlockId>block-1774453721594-xso7mc3ns</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn6817if-5cev2grxn</odePageId>
+          <odeBlockId>block-1774453721594-xso7mc3ns</odeBlockId>
+          <odeIdeviceId>idevice-1774453721399-0hieiu3zd</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">¿ENCAJAS EN ESTE ROMPECABEZAS?</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">LUCÍA ESTRADA VARELA</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
